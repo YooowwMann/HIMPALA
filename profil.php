@@ -127,7 +127,7 @@ include 'includes/header.php';
         
         <div class="card">
             <div class="card-content" style="text-align: center;">
-                <img src="assets/img/Ali.jpg" alt="Struktur Organisasi" style="max-width: 100%; height: auto; margin: 0 auto;" onerror="this.src='assets/img/placeholder.jpg'">
+                <img src="assets/img/Ali2.jpg" alt="Struktur Organisasi" style="max-width: 100%; height: auto; margin: 0 auto;" onerror="this.src='assets/img/placeholder.jpg'">
                 <p class="mt-2" style="color: var(--gray); font-style: italic;">Organizational structure will be updated regularly</p>
             </div>
         </div>
